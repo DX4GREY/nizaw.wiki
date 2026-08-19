@@ -79,7 +79,7 @@ cmake --build build --parallel
 
 ## Project status
 
-**Version:** 3.0.5
+**Version:** 3.0.6
 
 The project currently targets Linux x86_64 systems with C++20 and builds a complete modular library plus a CLI executable. The default build includes all modules (core, system, process, filesystem, storage, network, service, security, plugin, remote, agent), tests, and the `nizaw` CLI. Examples can be enabled with `-DNIZAW_BUILD_EXAMPLES=ON`.
 
